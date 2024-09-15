@@ -73,23 +73,6 @@ app.get("/users/:id", (req, res) => {
 
 In this case, the `:id` part of the route is dynamic. When a request like `/users/123` is made, `req.params.id` will be `123`.
 
-## Middleware
-
-Pathless supports middleware functions that allow you to execute code before or after route handlers. Middleware is useful for tasks like authentication, logging, or request parsing.
-
-### Global Middleware
-
-You can apply middleware globally to all routes:
-
-```js
-app.use((req, res, next) => {
-  console.log("Request received:", req.method, req.url);
-  next();
-});
-```
-
-In this example, the middleware logs every request made to the server.
-
 ## Modular Routers
 
 Pathless allows you to break your application into smaller, modular routers. You can define separate routers and mount them to different paths.
