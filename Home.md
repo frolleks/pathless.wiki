@@ -1,4 +1,4 @@
-**Pathless** is a lightweight, flexible routing library for building powerful Node.js applications. Designed for simplicity and speed, Pathless provides an intuitive API for handling HTTP requests and organizing your routes. Whether you're building a small web app or a large-scale API, Pathless gives you the tools to scale and grow with ease.
+**Pathless** is a lightweight, flexible routing library for building powerful Node.js applications. Designed for simplicity and speed, Pathless provides an intuitive API for handling HTTP requests and organizing your routes.
 
 ## Features
 
