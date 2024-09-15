@@ -104,5 +104,5 @@ Now that you've successfully set up your first Pathless app, you're ready to exp
 - Using middleware for logging, authentication, and more.
 - Organizing routes using modular routers.
 
-Check out the [Routing Documentation](https://github.com/frolleks/pathless/wiki/Routing) for more details on how to make the most of Pathless.
+Check out the [Routing Documentation](/frolleks/pathless/wiki/Routing) for more details on how to make the most of Pathless.
 
