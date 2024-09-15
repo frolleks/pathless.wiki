@@ -90,23 +90,6 @@ app.use((req, res, next) => {
 
 In this example, the middleware logs every request made to the server.
 
-### Route-Specific Middleware
-
-You can also apply middleware to specific routes:
-
-```js
-app.use("/admin", (req, res, next) => {
-  console.log("Admin route accessed");
-  next();
-});
-
-app.get("/admin/dashboard", (req, res) => {
-  res.text("Admin Dashboard");
-});
-```
-
-Here, the middleware will only be executed for routes that start with `/admin`.
-
 ## Modular Routers
 
 Pathless allows you to break your application into smaller, modular routers. You can define separate routers and mount them to different paths.
