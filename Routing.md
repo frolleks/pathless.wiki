@@ -106,19 +106,4 @@ In this example:
 - The `/users` router handles routes like `/users` and `/users/:id`.
 - You can easily modularize different parts of your application (e.g., users, products) using routers.
 
-## Handling Request Body
-
-Pathless includes body-parsing middleware by default. It supports JSON, URL-encoded, and multipart form data.
-
-### Example: Parsing JSON Body
-
-```js
-app.post("/users", (req, res) => {
-  const { name, age } = req.body;
-  res.json({ message: `User ${name} (${age} years old) created.` });
-});
-```
-
-In this case, if the client sends a JSON body, it will be automatically parsed and made available on `req.body`.
-
 
