@@ -11,9 +11,9 @@ To define routes, you need to create an instance of an app. You can then specify
 Here's an example that sets up a route to return a "Hello World" message:
 
 ```js
-import { createApp } from "pathless";
+import pathless from "pathless";
 
-const app = createApp();
+const app = pathless();
 
 // Define a GET route for the root path
 app.get("/", (req, res) => {
