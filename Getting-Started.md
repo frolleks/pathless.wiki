@@ -54,9 +54,9 @@ Here’s the code for your first Pathless application:
 ### For CommonJS:
 ```js
 // CommonJS
-const { createApp } = require("pathless");
+const pathless = require("pathless");
 
-const app = createApp();
+const app = pathless();
 
 app.get("/", (req, res) => {
   res.text("Hello from Pathless");
@@ -70,9 +70,9 @@ app.listen(3000, () => {
 ### For ES Modules (ESM):
 ```js
 // ES Modules (ESM)
-import { createApp } from "pathless";
+import pathless from "pathless";
 
-const app = createApp();
+const app = pathless();
 
 app.get("/", (req, res) => {
   res.text("Hello from Pathless");
